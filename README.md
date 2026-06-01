@@ -5,13 +5,13 @@ A simpler way to write CSS. Use `.sss` files with intuitive properties like `cen
 ## Install
 
 ```bash
-npm install -g sss-css
+npm install -g @a-developer-who-exists/sss-css
 ```
 
 Or in a project:
 
 ```bash
-npm install sss-css
+npm install @a-developer-who-exists/sss-css
 ```
 
 ## Quick start
@@ -79,7 +79,7 @@ The dev server serves the runtime at `/__sss__/client.js` automatically.
 If you installed locally with npm, you can also use:
 
 ```html
-<script type="module" src="./node_modules/sss-css/src/client.js"></script>
+<script type="module" src="./node_modules/@a-developer-who-exists/sss-css/src/client.js"></script>
 <link rel="stylesheet" href="styles.sss" />
 ```
 
@@ -112,7 +112,7 @@ Standard CSS properties (`width`, `color`, `gap`, etc.) pass through unchanged.
 ## Programmatic use
 
 ```js
-import { compile } from "sss-css";
+import { compile } from "@a-developer-who-exists/sss-css";
 
 const css = compile(`
   .box {
@@ -127,7 +127,6 @@ const css = compile(`
 1. Update `author` and `repository` in `package.json`
 2. Create a GitHub repo and push the code
 3. Log in: `npm login`
-4. Check the name is available: `npm view sss-css` (rename in `package.json` if taken)
 5. Publish: `npm publish`
 
 ## License

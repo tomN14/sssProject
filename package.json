@@ -1,0 +1,40 @@
+{
+  "name": "sss-css",
+  "version": "1.0.0",
+  "description": "SSS — a simpler CSS language. Write .sss files with center: true instead of flexbox boilerplate.",
+  "type": "module",
+  "license": "MIT",
+  "author": "someone",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tomN14/sss-css.git"
+  },
+  "keywords": [
+    "css",
+    "sss",
+    "stylesheet",
+    "preprocessor",
+    "simple-css"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "sss": "./src/cli.js"
+  },
+  "exports": {
+    ".": "./src/compiler.js",
+    "./compiler": "./src/compiler.js",
+    "./client": "./src/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "examples",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "demo": "node src/cli.js serve examples"
+  }
+}
